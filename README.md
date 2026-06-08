@@ -1,6 +1,6 @@
 📊 Profit, Loss & Returns Analysis — Superstore Data
 Tool: Tableau | Program: TripleTen Business Analyst Program (Sprint 4)
-🔗 View Live Dashboard on Tableau Public
+🔗 [View Live Dashboard on Tableau Public](https://public.tableau.com/views/MargaritaBegazoSprint4/Return_Dashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 📌 Business Problem
 A retail superstore was experiencing profitability issues and high return rates across certain product categories. The goal was to identify which products were losing money, which categories had the highest return rates, and when and where advertising spend would generate the strongest return on investment.
